@@ -1,0 +1,10 @@
+### TODO List
+* Simplify Shuffle and implement in pattern write-mode
+* Finish keyboard shortcuts
+* Fix Quantization of **Tap**
+* Fix available measures
+* Implement **Track Write** (push new patterns)
+* Implement **Track Play** (update display and keys according to processor's state)
+* Implement Track Editing (jump to measures, delete measure(s), copy & paste)
+* Emulate multi-touch on single-touch devices with visual helpers
+* Implement no-decay (hold) time in **basic voice**
