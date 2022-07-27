@@ -8,3 +8,4 @@
 * Implement Track Editing (jump to measures, delete measure(s), copy & paste)
 * Emulate multi-touch on single-touch devices with visual helpers
 * Implement no-decay (hold) time in **basic voice**
+* Compare sound volumes to original
