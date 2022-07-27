@@ -1,6 +1,6 @@
 ### TODO List
 * Simplify Shuffle and implement in pattern write-mode
-* Finish keyboard shortcuts
+* ~~Finish keyboard shortcuts~~
 * Fix Quantization of **Tap**
 * Fix available measures
 * Implement **Track Write** (push new patterns)
