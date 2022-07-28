@@ -2,6 +2,7 @@
 * ~~Simplify Shuffle and implement in pattern write-mode~~
 * ~~keyboard shortcuts should toggle button:active state~~
 * ~~Finish keyboard shortcuts~~
+* Put static html in single div and try force bitmap caching vector graphics
 * Fix Quantization of **Tap**
 * Fix available measures
 * Implement **Track Write** (push new patterns)
