@@ -1,6 +1,6 @@
 ### TODO List
-* Simplify Shuffle and implement in pattern write-mode
-* keyboard shortcuts should toggle button:active state
+* ~~Simplify Shuffle and implement in pattern write-mode~~
+* ~~keyboard shortcuts should toggle button:active state~~
 * ~~Finish keyboard shortcuts~~
 * Fix Quantization of **Tap**
 * Fix available measures
