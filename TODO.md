@@ -1,6 +1,7 @@
 ### TODO List
 * Pattern chaining
 * Bundle changes in worklet to send less messages
+* Fix Last Step decrease bug (16 > 3 glitches)
 * Put static html in single div and try force bitmap caching vector graphics
 * Fix Quantization of **Tap**
 * Reset track playback
