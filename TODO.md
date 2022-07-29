@@ -14,6 +14,8 @@
 * Pattern Copy/Paste
 * Tape > File Api
 * Ext Instruments
+* Tutorial
+* Rename github repository to tr-909
 * ~~**Track Write** (push new patterns)~~
 * ~~Simplify Shuffle and implement in pattern write-mode~~
 * ~~keyboard shortcuts should toggle button:active state~~
