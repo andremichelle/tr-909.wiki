@@ -1,15 +1,23 @@
 ### TODO List
-* ~~Simplify Shuffle and implement in pattern write-mode~~
-* ~~keyboard shortcuts should toggle button:active state~~
-* ~~Finish keyboard shortcuts~~
 * Pattern chaining
 * Put static html in single div and try force bitmap caching vector graphics
 * Fix Quantization of **Tap**
-* ~~Fix available measures~~
-* Implement **Track Write** (push new patterns)
-* ~~Implement **Track Play** (update display and keys according to processor's state)~~
+* Reset track playback
+* Send stop event from processor when track playback is completed
 * Implement Track Editing (jump to measures, delete measure(s), copy & paste)
 * Emulate multi-touch on single-touch devices with visual helpers
-* ~~Implement no-decay (hold) time in **basic voice**~~
 * Compare sound volumes to original
 * Display needs a provider stack
+* Guide only when tap-mode is active
+* Last Measure (Display & Input)
+* Tempo Mode
+* Pattern Copy/Paste
+* Tape > File Api
+* Ext Instruments
+* ~~**Track Write** (push new patterns)~~
+* ~~Simplify Shuffle and implement in pattern write-mode~~
+* ~~keyboard shortcuts should toggle button:active state~~
+* ~~Finish keyboard shortcuts~~
+* ~~Fix available measures~~
+* ~~*Track Play** (update display and keys according to processor's state)~~
+* ~~No-decay (hold) time in **basic voice**~~
