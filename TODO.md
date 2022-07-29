@@ -1,5 +1,6 @@
 ### TODO List
 * Pattern chaining
+* Bundle changes in worklet to send less messages
 * Put static html in single div and try force bitmap caching vector graphics
 * Fix Quantization of **Tap**
 * Reset track playback
