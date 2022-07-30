@@ -9,7 +9,6 @@
 * Implement Track Editing (jump to measures, delete measure(s), copy & paste)
 * Emulate multi-touch on single-touch devices with visual helpers
 * Compare sound volumes to original
-* Display needs a provider stack
 * Guide only when tap-mode is active
 * Last Measure (Display & Input)
 * Tempo Mode
@@ -18,6 +17,7 @@
 * Ext Instruments
 * Tutorial
 * Rename github repository to tr-909
+* ~~Display needs a provider stack~~
 * ~~**Track Write** (push new patterns)~~
 * ~~Simplify Shuffle and implement in pattern write-mode~~
 * ~~keyboard shortcuts should toggle button:active state~~
