@@ -1,12 +1,11 @@
 ### TODO List
 * Pattern chaining
-* Bundle changes in worklet to send less messages
 * Fix Last Step decrease bug (16 > 3 glitches)
 * Put static html in single div and try force bitmap caching vector graphics
 * Fix Quantization of **Tap**
 * Reset track playback
 * Send stop event from processor when track playback is completed
-* Implement Track Editing (jump to measures, delete measure(s), copy & paste)
+* Implement Track Editing (~~jump to measures~~, delete measure(s))
 * Emulate multi-touch on single-touch devices with visual helpers
 * Compare sound volumes to original
 * Guide only when tap-mode is active
@@ -17,6 +16,7 @@
 * Ext Instruments
 * Tutorial
 * Rename github repository to tr-909
+* ~~Bundle changes in worklet to send less messages~~
 * ~~Display needs a provider stack~~
 * ~~**Track Write** (push new patterns)~~
 * ~~Simplify Shuffle and implement in pattern write-mode~~
