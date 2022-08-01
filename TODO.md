@@ -3,8 +3,6 @@
 * Fix Last Step decrease bug (16 > 3 glitches)
 * Put static html in single div and try force bitmap caching vector graphics
 * Fix Quantization of **Tap**
-* Reset track playback
-* Send stop event from processor when track playback is completed
 * Implement Track Editing (~~jump to measures~~, delete measure(s))
 * Emulate multi-touch on single-touch devices with visual helpers
 * Compare sound volumes to original
@@ -16,6 +14,8 @@
 * Ext Instruments
 * Tutorial
 * Rename github repository to tr-909
+* ~~Reset track playback~~
+* ~~Send stop event from processor when track playback is completed~~
 * ~~Bundle changes in worklet to send less messages~~
 * ~~Display needs a provider stack~~
 * ~~**Track Write** (push new patterns)~~
