@@ -1,6 +1,5 @@
 ### TODO List
 * Pattern chaining
-* Put static html in single div and try force bitmap caching vector graphics
 * Fix Quantization of **Tap**
 * Implement Track Editing (~~jump to measures~~, delete measure(s))
 * Emulate multi-touch on single-touch devices with visual helpers
