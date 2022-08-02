@@ -1,6 +1,5 @@
 ### TODO List
 * Pattern chaining
-* Fix Last Step decrease bug (16 > 3 glitches)
 * Put static html in single div and try force bitmap caching vector graphics
 * Fix Quantization of **Tap**
 * Implement Track Editing (~~jump to measures~~, delete measure(s))
@@ -14,6 +13,7 @@
 * Ext Instruments
 * Tutorial
 * Rename github repository to tr-909
+* ~~Fix Last Step decrease bug (16 > 3 glitches)~~
 * ~~Reset track playback~~
 * ~~Send stop event from processor when track playback is completed~~
 * ~~Bundle changes in worklet to send less messages~~
