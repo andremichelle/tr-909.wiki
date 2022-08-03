@@ -2,9 +2,7 @@
 * Pattern chaining
 * Fix Quantization of **Tap**
 * Implement Track Editing (~~jump to measures~~, delete measure(s))
-* Emulate multi-touch on single-touch devices with visual helpers
 * Compare sound volumes to original
-* Guide only when tap-mode is active
 * Last Measure (Display & Input)
 * Tempo Mode
 * Pattern Copy/Paste
@@ -12,6 +10,8 @@
 * Ext Instruments
 * Tutorial
 * Rename github repository to tr-909
+* ~~Guide only when tap-mode is active~~
+* ~~Emulate multi-touch on single-touch devices with visual helpers~~
 * ~~Fix Last Step decrease bug (16 > 3 glitches)~~
 * ~~Reset track playback~~
 * ~~Send stop event from processor when track playback is completed~~
