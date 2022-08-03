@@ -3,7 +3,6 @@
 * Fix Quantization of **Tap**
 * Implement Track Editing (~~jump to measures~~, delete measure(s))
 * Compare sound volumes to original
-* Last Measure (Display & Input)
 * Tempo Mode
 * Pattern Copy/Paste
 * Tape > File Api
@@ -11,6 +10,7 @@
 * Tutorial
 * Layout should maximize machine inside a 'frame' where there is space for context-menu and infos.
 * Rename github repository to tr-909
+* ~~Last Measure (Display & Input)~~
 * ~~Guide only when tap-mode is active~~
 * ~~Emulate multi-touch on single-touch devices with visual helpers~~
 * ~~Fix Last Step decrease bug (16 > 3 glitches)~~
