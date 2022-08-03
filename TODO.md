@@ -9,6 +9,7 @@
 * Tape > File Api
 * Ext Instruments
 * Tutorial
+* Layout should maximize machine inside a 'frame' where there is space for context-menu and infos.
 * Rename github repository to tr-909
 * ~~Guide only when tap-mode is active~~
 * ~~Emulate multi-touch on single-touch devices with visual helpers~~
