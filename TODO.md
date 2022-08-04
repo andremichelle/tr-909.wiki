@@ -7,7 +7,7 @@
 * Pattern Copy/Paste
 * Tape > File Api
 * Ext Instruments
-* Tutorial
+* Tutorial / Manual
 * Layout should maximize machine inside a 'frame' where there is space for context-menu and infos.
 * Show which keys can now be pressed within a certain state (e.g. last-step in step-mode should highlight all main-keys)
 * ~~Rename github repository to tr-909~~
