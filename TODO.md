@@ -9,7 +9,8 @@
 * Ext Instruments
 * Tutorial
 * Layout should maximize machine inside a 'frame' where there is space for context-menu and infos.
-* Rename github repository to tr-909
+* Show which keys can now be pressed within a certain state (e.g. last-step in step-mode should highlight all main-keys)
+* ~~Rename github repository to tr-909~~
 * ~~Last Measure (Display & Input)~~
 * ~~Guide only when tap-mode is active~~
 * ~~Emulate multi-touch on single-touch devices with visual helpers~~
