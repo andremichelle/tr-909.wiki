@@ -1,6 +1,7 @@
 ### TODO List
-* Pattern chaining
-* Fix Quantization of **Tap**
+* Keyboard shortcuts list
+* Permanent Pattern chaining
+* Fix Quantisation of **Tap**
 * Implement Track Editing (~~jump to measures~~, delete measure(s))
 * Compare sound volumes to original
 * Tempo Mode
@@ -8,7 +9,8 @@
 * Tape > File Api
 * Ext Instruments
 * Tutorial / Manual
-* Layout should maximize machine inside a 'frame' where there is space for context-menu and infos.
+* Tooltips / Flyouts
+* ~~Layout should maximize machine inside a 'frame' where there is space for context-menu and infos.~~
 * Show which keys can now be pressed within a certain state (e.g. last-step in step-mode should highlight all main-keys)
 * ~~Rename github repository to tr-909~~
 * ~~Last Measure (Display & Input)~~
