@@ -1,4 +1,5 @@
 * Support Firefox (merge worklet code into single js file)
+* Use global frame-listener which stops, when page is not visible (avoid event clutter)
 * Turn off tooltips
 * Keyboard shortcuts list
 * Keyboard layout detection
