@@ -4,7 +4,7 @@ The TR-909 is one of the most iconic drum-machines released 1984. It failed on t
 When turned on, the machine initializes itself in the **track-play** state, where you can already play all instruments by clicking one of the 16 the **main-keys**. Since the machine starts with an empty memory, there is not much else to do other than turning some knobs and listen on how they change the sound of each instruments.
 # Before You Start
 This machine is quite cumbersome to operate. For instance you will find some keys only work depending on the transport state (playing or paused). Also most pattern functions are only available in step-editing mode and not in tap mode. It can be quite frustrating in the beginning, but in general it is not a very complex machine.
-# How to Operate the User-Interface
+# How to Operate
 Depending on your device, you can touch the main- and function-keys simultaneously on large multi-touch devices. For many operations on the machine this is necessary and quite common for devices from that era. On a desktop device you can use keyboard shortcuts, where only the U.S. keyboard-layout is currently supported. Hover over the keys to get a tooltip displaying the key that is associated to that shortcuts.
 ## Main Keys (16+1 keys)
 Those keys are located in the bottom row and support multiple functions, however most prominently used for editing steps. But also to let you input values, modify track sequences, copy pattern and load from tape (not yet emulated). The extra main-key is to complete certain actions or select the total-accent steps.
