@@ -29,7 +29,11 @@ Hit this function-key to cycle through the scalings of a pattern (1/16 is defaul
 Hold this function-key to observe and change the current shuffle amount (1-7) and flam-delay times (9-16) as indicated by the led of the two main-keys for each range. Press a main-key (except 8) while still holding the function-key to change the shuffle amount or flam-delay.
 ### Clear
 In step-editing mode, holding this function-key will clear the _just_ being played step of the currently selected instrument.
-### Tap Editing
-
+## Tap Editing
+In this mode, **Last Step**, **Shuffle/Flam** and **Instrument Select** have no effect. 
+### Scale
+Scale works the same as in step-editing mode.
+### Clear
+In tap-mode you have to hold CLEAR and press the corresponding main-key for the desired instrument which steps you like to be deleted. As in step-editing mode they will be deleted the moment they got played.
 
 more to come... contact me if you like to help or [google for the original manual](https://www.google.com/search?q=tr-909+manual)
