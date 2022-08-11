@@ -1,5 +1,5 @@
 * Support Firefox (merge worklet code into single js file)
-* Turn off tooltips
+* Ability to turn off tooltips
 * Keyboard shortcuts list
 * Keyboard layout detection
 * Permanent Pattern chaining
