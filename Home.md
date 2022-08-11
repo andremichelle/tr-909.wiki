@@ -1,1 +1,2 @@
-Welcome to the tr-909 wiki!
+* [Manual](../Manual)
+* [Todo](../TODO)
