@@ -34,7 +34,7 @@ In this mode, **Last Step**, **Shuffle/Flam** and **Instrument Select** have no 
 Scale works the same as in step-editing mode.
 ### Clear
 In tap-mode you have to hold CLEAR and press the corresponding main-key for the desired instrument which steps you like to be deleted. As in step-editing mode they will be deleted the moment they got played.
-### Copy Pattern
+## Copy Pattern
 Copying a pattern is strangely reversed to what we are used to nowadays. First make sure the machine is **not** playing. Select a pattern with a main-key you like to **paste** to. Now hold the **SHIFT** key and press the main-key labelled **COPY** and while still holding **SHIFT** you can now switch between different banks, pattern groups and patterns you like to **copy**. While still holding **SHIFT**, hit the ENTER key. You now copied a pattern.
 
 more to come... contact me if you like to help or [google for the original manual](https://www.google.com/search?q=tr-909+manual)
