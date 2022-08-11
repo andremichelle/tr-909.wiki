@@ -11,6 +11,8 @@ Those keys are located in the bottom row and support multiple functions, however
 Those keys usually working together with other pressed keys and only in certain situations. The **SHIFT** key allows you execute alternative functions usually displayed in orange at the bottom of the function keys in the mid-centered row (Track Play, etc..). It also changes the function of the main-keys.
 ### Function Keys (Row - 14 keys)
 Those keys let you change the mode of the machine, be it track/pattern play/write mode or switching banks, displaying the tempo, etc...
+### Play / Transport Keys
+It is nowadays very unusual to have two buttons for the Playback State. Press Start to play (from start) and Stop/Cont to pause and resume (continue at current position).
 ### Location of the Keys
 ![location of keys](https://raw.githubusercontent.com/andremichelle/tr-909/main/manual/keys.png)
 ## Write a Pattern
