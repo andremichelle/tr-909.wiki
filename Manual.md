@@ -24,4 +24,4 @@ Hold **SHIFT** and press of the Pattern (Group) function-keys (1, 2 or 3). The k
 Press **START** to go into the edit mode. You can now use the main-keys to change the state of any of the 16 steps starting with the **BASS DRUM**. To change the instrument, hold **INSTRUMENT-SELECT** and press the corresponding main-key(s).
 
 
-more to come... contact me if you like to help.
+more to come... contact me if you like to help or [google for the original manual](https://www.google.com/search?q=tr-909+manual)
