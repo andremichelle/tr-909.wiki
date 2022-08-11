@@ -17,7 +17,6 @@ It is nowadays very unusual to have two buttons for the Playback State. Press St
 ## Location of the Keys
 ![location of keys](https://raw.githubusercontent.com/andremichelle/tr-909/main/manual/keys.png)
 # Pattern Write Mode
-## Select a Pattern
 Hold **SHIFT** and press of the Pattern (Group) function-keys (1, 2 or 3). The key starts blinking and the machine is now in pattern-write mode. As long as the machine is not playing, you can select a pattern within the pattern-group with the 16 main-keys. A flashing led on the corresponding main-key shows you which pattern in selected.
 ## Step Editing
 Press **START** to go into the edit mode. You can now use the main-keys to change the state of any of the 16 steps starting with the **BASS DRUM**. To change the instrument, hold **INSTRUMENT-SELECT** and press the corresponding main-key(s). Instruments with accents will cycle through the available step-states (none, normal, accent) rather than simply being on or off. Those instruments also have a special step-state called **FLAM** (double-hit). While holding **INSTRUMENT-SELECT** press both adjacent keys of the instrument. The hihat is again an exception from this rule, where pressing both keys applies to the open hihat instead of **FLAM**.
