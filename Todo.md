@@ -1,3 +1,4 @@
+* Support Firefox (merge worklet code into single js file)
 * Keyboard shortcuts list
 * Keyboard layout detection
 * Permanent Pattern chaining
