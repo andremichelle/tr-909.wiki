@@ -21,7 +21,7 @@ It is nowadays very unusual to have two buttons for the Playback State. Press St
 ### Select a Pattern
 Hold **SHIFT** and press of the Pattern (Group) function-keys (1, 2 or 3). The key starts blinking and the machine is now in pattern-write mode. As long as the machine is not playing, you can select a pattern within the pattern-group with the 16 main-keys. A flashing led on the corresponding main-key shows you which pattern in selected.
 ### Step Editing
-Press START to go into the edit mode. You can now use the main-keys to change the state of any of the 16 steps starting with the **BASSDRUM**. To change the instrument, hold **INSTRUMENT-SELECT** and press the corresponding main-key(s).
+Press **START** to go into the edit mode. You can now use the main-keys to change the state of any of the 16 steps starting with the **BASSDRUM**. To change the instrument, hold **INSTRUMENT-SELECT** and press the corresponding main-key(s).
 
 
 more to come... contact me if you like to help.
