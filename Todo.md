@@ -1,8 +1,7 @@
+## Features
 * Ability to turn off tooltips
 * Keyboard shortcuts list
-* Permanent Pattern chaining
-* Fix Quantisation of **Tap**
-* Implement Track Editing (~~jump to measures~~, delete measure(s))
+* Implement Track Editing (~~jump to measures~~, insert/delete measure(s))
 * Compare sound volumes to original
 * Tempo Mode
 * Tape > File Api
@@ -13,6 +12,8 @@
 ## Moved to [Issues](https://github.com/andremichelle/tr-909/issues)
 * Support Firefox
 * Keyboard layout detection
+* Permanent Pattern chaining
+* Fix Quantisation of **Tap**
 ## Completed
 * ~~Use global frame-listener which stops, when page is not visible (avoid event clutter)~~
 * ~~Pattern Copy/Paste~~
