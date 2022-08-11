@@ -1,7 +1,5 @@
-* Support Firefox (merge worklet code into single js file)
 * Ability to turn off tooltips
 * Keyboard shortcuts list
-* Keyboard layout detection
 * Permanent Pattern chaining
 * Fix Quantisation of **Tap**
 * Implement Track Editing (~~jump to measures~~, delete measure(s))
@@ -12,7 +10,9 @@
 * Tutorial / Manual
 * Midi
 * Show which keys can now be pressed within a certain state (e.g. last-step in step-mode should highlight all main-keys)
-
+## Moved to [Issues](https://github.com/andremichelle/tr-909/issues)
+* Support Firefox
+* Keyboard layout detection
 ## Completed
 * ~~Use global frame-listener which stops, when page is not visible (avoid event clutter)~~
 * ~~Pattern Copy/Paste~~
