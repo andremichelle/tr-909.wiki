@@ -1,7 +1,6 @@
 ## Features
 * Ability to turn off tooltips
 * Keyboard shortcuts list
-* Implement Track Editing (~~jump to measures~~, insert/delete measure(s))
 * Compare sound volumes to original
 * Tempo Mode
 * Tape > File Api
@@ -14,6 +13,7 @@
 * Keyboard layout detection
 * Permanent Pattern chaining
 * Fix Quantisation of **Tap**
+* Implement Track Editing (~~jump to measures~~, insert/delete measure(s))
 ## Completed
 * ~~Use global frame-listener which stops, when page is not visible (avoid event clutter)~~
 * ~~Pattern Copy/Paste~~
