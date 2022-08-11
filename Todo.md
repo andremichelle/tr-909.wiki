@@ -1,4 +1,5 @@
 * Keyboard shortcuts list
+* Keyboard layout detection
 * Permanent Pattern chaining
 * Fix Quantisation of **Tap**
 * Implement Track Editing (~~jump to measures~~, delete measure(s))
@@ -8,6 +9,7 @@
 * Tape > File Api
 * Ext Instruments
 * Tutorial / Manual
+* Midi
 * Show which keys can now be pressed within a certain state (e.g. last-step in step-mode should highlight all main-keys)
 * ~~Tooltips~~ / Flyouts
 * ~~Layout should maximize machine inside a 'frame' where there is space for context-menu and infos.~~
