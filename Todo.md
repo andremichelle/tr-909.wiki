@@ -1,5 +1,4 @@
 * Support Firefox (merge worklet code into single js file)
-* Use global frame-listener which stops, when page is not visible (avoid event clutter)
 * Turn off tooltips
 * Keyboard shortcuts list
 * Keyboard layout detection
@@ -13,6 +12,9 @@
 * Tutorial / Manual
 * Midi
 * Show which keys can now be pressed within a certain state (e.g. last-step in step-mode should highlight all main-keys)
+
+## Completed
+* ~~Use global frame-listener which stops, when page is not visible (avoid event clutter)~~
 * ~~Pattern Copy/Paste~~
 * ~~Tooltips~~ / Flyouts
 * ~~Layout should maximize machine inside a 'frame' where there is space for context-menu and infos.~~
