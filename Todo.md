@@ -7,12 +7,12 @@
 * Implement Track Editing (~~jump to measures~~, delete measure(s))
 * Compare sound volumes to original
 * Tempo Mode
-* Pattern Copy/Paste
 * Tape > File Api
 * Ext Instruments
 * Tutorial / Manual
 * Midi
 * Show which keys can now be pressed within a certain state (e.g. last-step in step-mode should highlight all main-keys)
+* ~~Pattern Copy/Paste~~
 * ~~Tooltips~~ / Flyouts
 * ~~Layout should maximize machine inside a 'frame' where there is space for context-menu and infos.~~
 * ~~Rename github repository to tr-909~~
