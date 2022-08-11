@@ -15,5 +15,8 @@ Those keys let you change the mode of the machine, be it track/pattern play/writ
 It is nowadays very unusual to have two buttons for the Playback State. Press Start to play (from start) and Stop/Cont to pause and resume (continue at current position).
 ### Location of the Keys
 ![location of keys](https://raw.githubusercontent.com/andremichelle/tr-909/main/manual/keys.png)
-## Write a Pattern
-Hold SHIFT and press of the Pattern function-keys (1, 2 or 3). The key starts blinking and the machine is now in pattern-write mode.
+## Writing a Pattern
+### Switch to Pattern Write Mode and Select a Pattern
+Hold **SHIFT** and press of the Pattern (Group) function-keys (1, 2 or 3). The key starts blinking and the machine is now in pattern-write mode. As long as the machine is not playing, you can select a pattern within the pattern-group with the 16 main-keys. A flashing led on the corresponding main-key shows you which pattern in selected.
+### Step Editing
+Press START to go into the edit mode. You can now use the main-keys to change the state of any of the 16 steps starting with the **BASSDRUM**. To change the instrument, hold **INSTRUMENT-SELECT** and press the corresponding main-key.
