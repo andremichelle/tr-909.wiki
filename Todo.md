@@ -1,4 +1,3 @@
-### Todo
 * Keyboard shortcuts list
 * Permanent Pattern chaining
 * Fix Quantisation of **Tap**
