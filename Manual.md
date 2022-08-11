@@ -14,7 +14,7 @@ Those keys usually working together with other pressed keys and only in certain 
 Those keys let you change the mode of the machine, be it track/pattern play/write mode or switching banks, displaying the tempo, etc...
 ## Play / Transport Keys
 It is nowadays very unusual to have two buttons for the Playback State. Press Start to play (from start) and Stop/Cont to pause and resume (continue at current position).
-### Location of the Keys
+## Location of the Keys
 ![location of keys](https://raw.githubusercontent.com/andremichelle/tr-909/main/manual/keys.png)
 # Pattern Write Mode
 ## Select a Pattern
