@@ -2,7 +2,7 @@
 ## Introduction
 The TR-909 is one of the most iconic drum-machines released 1984. It failed on the market hence only 10000 units were produced. However it laid down the foundation of house and techno music in the late 80s and it still the most recognisable drum-machine to this date.
 ## Initial State of the Machine
-When turned on, the machine initializes itself in the **track-play** state, where you can already play all instruments by clicking one of the 16 the **main-keys**. Since the machine starts with an empty memory, there is not much else to do other than turning some knobs and watch how they change the sound of each instruments.
+When turned on, the machine initializes itself in the **track-play** state, where you can already play all instruments by clicking one of the 16 the **main-keys**. Since the machine starts with an empty memory, there is not much else to do other than turning some knobs and listen on how they change the sound of each instruments.
 ## Before You Start
 This machine is quite cumbersome to operate. For instance you will find some keys only work depending on the transport state (playing or paused). Also most pattern functions are only available in step-editing mode and not in tap mode. It can be quite frustrating in the beginning, but in general it is not a very complex machine.
 ## How to Operate the User-Interface
