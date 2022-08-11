@@ -30,7 +30,7 @@ Hold this function-key to observe and change the current shuffle amount (1-7) an
 ### Clear
 In step-editing mode, holding this function-key will clear the _just_ being played step of the currently selected instrument.
 ## Tap Editing
-In this mode, **Last Step**, **Shuffle/Flam** and **Instrument Select** have no effect. 
+In this mode, **Last Step**, **Shuffle/Flam** and **Instrument Select** have no effect. _The implementation is not quite final at the moment, so expect to often miss steps._
 ### Scale
 Scale works the same as in step-editing mode.
 ### Clear
