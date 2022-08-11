@@ -1,2 +1,2 @@
-* [Manual](../Manual)
-* [Todo](../TODO)
+* [Manual](Manual)
+* [Todo](TODO)
