@@ -29,7 +29,7 @@ Hold this function-key to observe and change the current shuffle amount (1-7) an
 ### Clear
 In step-editing mode, holding this function-key will clear the _just_ being played step of the currently selected instrument.
 ## Tap Editing
-In this mode, **Last Step**, **Shuffle/Flam** and **Instrument Select** have no effect. _The implementation is not quite final at the moment, so expect to often miss steps._ You can get some kind of metronome (rim-shot every quarter note), if you toggle the **CYCLE/GUIDE** function-key.
+In this mode, **Last Step**, **Shuffle/Flam** and **Instrument Select** have no effect. You can get some kind of metronome (rim-shot every quarter note), if you toggle the **CYCLE/GUIDE** function-key. _The implementation is not quite final at the moment, so expect to often miss steps._
 ### Scale
 Scale works the same as in step-editing mode.
 ### Clear
