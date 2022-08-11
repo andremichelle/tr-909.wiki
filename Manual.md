@@ -1,0 +1,13 @@
+# TR-909 Manual
+## Introduction
+The TR-909 is one of the most iconic drum-machines released 1984. It failed on the market and only 10000 units were produced, but it laid down the foundation of the birth of house and techno music in the late 80s.
+## Initial State of the Machine
+When turned on, the machine initializes itself in the **track-play** state, where you can already play all instruments by clicking one of the 16 the **main-keys**. Since the machine starts with an empty memory, there is not much else to do other than turning some knobs and watch how they change the sound of each instruments.
+## How to Operate the User-Interface
+Depending on your device, you can touch the main- and function-keys simultaneously on large multi-touch devices. For many operations on the machine this is necessary and quite common for devices from that era. On a desktop device you can use keyboard shortcuts, where only the U.S. keyboard-layout is currently supported. Hover over the keys to get a tooltip displaying the key that is associated to that shortcuts.
+### Main Keys
+Those keys are located in the bottom row and support multiple functions, however most prominently used for editing steps. But also to let you input values, modify track sequences, copy pattern and load from tape (not yet emulated).
+### Function Keys (Left Grid - 6 keys)
+Those keys usually working together with other pressed keys and only in certain situations. The **SHIFT** key allows you execute alternative functions usually displayed in orange at the bottom of the function keys in the mid-centered row (Track Play, etc..). It also changes the function of the main-keys.
+### Function Keys (Center Row - 14 keys)
+Those keys let you change the mode of the machine, be it track/pattern play/write mode or switching banks, displaying the tempo, etc...
