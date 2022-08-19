@@ -19,6 +19,7 @@ It is nowadays very unusual to have two buttons for the Playback State. Press St
 ## Location of the Keys
 ![location of keys](https://raw.githubusercontent.com/andremichelle/tr-909/main/manual/keys.png)
 ## Keyboard Map (QWERTY)
+`All keys are also mapped to a QWERTY keyboard.`
 ![location of keys](https://raw.githubusercontent.com/andremichelle/tr-909/main/manual/keyboard.png)
 # Pattern Write Mode
 Hold **SHIFT** and press of the Pattern (Group) function-keys (1, 2 or 3). The key starts blinking and the machine is now in pattern-write mode. As long as the machine is not playing, you can select a pattern within the pattern-group with the 16 main-keys. A flashing led on the corresponding main-key shows you which pattern in selected.
